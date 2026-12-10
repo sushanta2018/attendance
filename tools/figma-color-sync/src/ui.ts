@@ -35,7 +35,7 @@ function requestColors() {
 async function sync(snapshot: Snapshot, currentGeneration: number) {
   const fingerprint = JSON.stringify(snapshot);
   if (fingerprint === lastSynced) {
-    status.textContent = 'Watching for color changes.';
+    status.textContent = 'Watching for foundation variable changes.';
     return;
   }
   controller = new AbortController();
@@ -43,8 +43,8 @@ async function sync(snapshot: Snapshot, currentGeneration: number) {
   if (!running || generation !== currentGeneration) return;
   lastSynced = fingerprint;
   status.textContent = changed
-    ? 'Colors sent to GitHub. The token workflow will propose an update.'
-    : 'Colors match GitHub. Watching for changes.';
+    ? 'Variables sent to GitHub. The token workflow will propose an update.'
+    : 'Variables match GitHub. Watching for changes.';
 }
 
 start.addEventListener('click', () => {
@@ -61,7 +61,7 @@ start.addEventListener('click', () => {
   start.disabled = true;
   stop.disabled = false;
   tokenInput.disabled = true;
-  status.textContent = 'Reading Figma colors…';
+  status.textContent = 'Reading Figma variables…';
   requestColors();
 });
 stop.addEventListener('click', () => {
@@ -97,7 +97,7 @@ window.addEventListener('message', async (event: MessageEvent) => {
   clearTimeout(responseTimer);
   if (message?.type === 'error') {
     busy = false;
-    status.textContent = message.message ?? 'Could not read Figma colors.';
+    status.textContent = message.message ?? 'Could not read Figma variables.';
     schedule();
     return;
   }

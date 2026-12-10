@@ -77,3 +77,31 @@ test('Figma inverse-text primitive updates the mapped button foreground token', 
   );
   assert.equal(result.color['text-inverse'], '#fefdfc');
 });
+
+test('foundation metric changes reach shared spacing, typography and radius tokens', async () => {
+  const source = JSON.parse(
+    await readFile(
+      new URL('../../../attendance.json', import.meta.url),
+      'utf8',
+    ),
+  );
+  const mapping = JSON.parse(
+    await readFile(
+      new URL('../tokens-studio/mapping.json', import.meta.url),
+      'utf8',
+    ),
+  );
+  source['Attendly / Metrics/Base'].space['16'].$value = 19;
+  source['Attendly / Metrics/Base'].type.body.size.$value = 17;
+  source['Attendly / Metrics/Base'].radius['8'].$value = 9;
+  const selected = Object.fromEntries(
+    ['space.4', 'font-size.body', 'radius.sm', 'foundation.space-16'].map(
+      (key) => [key, mapping[key]],
+    ),
+  );
+  const result = convertTokens(source, selected, {});
+  assert.equal(result.space['4'], '19px');
+  assert.equal(result['font-size'].body, '17px');
+  assert.equal(result.radius.sm, '9px');
+  assert.equal(result.foundation['space-16'], '19px');
+});

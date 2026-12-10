@@ -45,7 +45,7 @@ export async function updateGithub(
       headers: { ...headers, 'Content-Type': 'application/json' },
       signal,
       body: JSON.stringify({
-        message: 'Sync Figma color variables',
+        message: 'Sync Figma foundation variables',
         content: encode(`${JSON.stringify(result.data, null, 2)}\n`),
         sha: file.sha,
         branch: 'main',
@@ -54,7 +54,7 @@ export async function updateGithub(
     if (update.status === 409 && attempt === 0) continue;
     if (!update.ok)
       throw new Error(
-        `GitHub update failed (${update.status}). No color update was confirmed.`,
+        `GitHub update failed (${update.status}). No foundation update was confirmed.`,
       );
     return true;
   }

@@ -187,5 +187,239 @@
   },
   "color.text-inverse": {
     "path": "Attendly / Semantic/Light.color.text.inverse"
+  },
+  "foundation.type-family": {
+    "path": "Attendly / Metrics/Base.type.family"
+  },
+  "foundation.type-weight-regular": {
+    "path": "Attendly / Metrics/Base.type.weight.regular"
+  },
+  "foundation.type-weight-medium": {
+    "path": "Attendly / Metrics/Base.type.weight.medium"
+  },
+  "foundation.type-weight-semibold": {
+    "path": "Attendly / Metrics/Base.type.weight.semibold"
+  },
+  "foundation.type-weight-bold": {
+    "path": "Attendly / Metrics/Base.type.weight.bold"
+  },
+  "foundation.type-display-size": {
+    "path": "Attendly / Metrics/Base.type.display.size",
+    "unit": "px"
+  },
+  "foundation.type-display-line-height": {
+    "path": "Attendly / Metrics/Base.type.display.line-height",
+    "unit": "px"
+  },
+  "foundation.type-page-heading-size": {
+    "path": "Attendly / Metrics/Base.type.page-heading.size",
+    "unit": "px"
+  },
+  "foundation.type-page-heading-line-height": {
+    "path": "Attendly / Metrics/Base.type.page-heading.line-height",
+    "unit": "px"
+  },
+  "foundation.type-section-heading-size": {
+    "path": "Attendly / Metrics/Base.type.section-heading.size",
+    "unit": "px"
+  },
+  "foundation.type-section-heading-line-height": {
+    "path": "Attendly / Metrics/Base.type.section-heading.line-height",
+    "unit": "px"
+  },
+  "foundation.type-body-size": {
+    "path": "Attendly / Metrics/Base.type.body.size",
+    "unit": "px"
+  },
+  "foundation.type-body-line-height": {
+    "path": "Attendly / Metrics/Base.type.body.line-height",
+    "unit": "px"
+  },
+  "foundation.type-label-size": {
+    "path": "Attendly / Metrics/Base.type.label.size",
+    "unit": "px"
+  },
+  "foundation.type-label-line-height": {
+    "path": "Attendly / Metrics/Base.type.label.line-height",
+    "unit": "px"
+  },
+  "foundation.type-caption-size": {
+    "path": "Attendly / Metrics/Base.type.caption.size",
+    "unit": "px"
+  },
+  "foundation.type-caption-line-height": {
+    "path": "Attendly / Metrics/Base.type.caption.line-height",
+    "unit": "px"
+  },
+  "foundation.type-metric-size": {
+    "path": "Attendly / Metrics/Base.type.metric.size",
+    "unit": "px"
+  },
+  "foundation.type-metric-line-height": {
+    "path": "Attendly / Metrics/Base.type.metric.line-height",
+    "unit": "px"
+  },
+  "foundation.space-0": {
+    "path": "Attendly / Metrics/Base.space.0",
+    "unit": "px"
+  },
+  "foundation.space-2": {
+    "path": "Attendly / Metrics/Base.space.2",
+    "unit": "px"
+  },
+  "foundation.space-4": {
+    "path": "Attendly / Metrics/Base.space.4",
+    "unit": "px"
+  },
+  "foundation.space-6": {
+    "path": "Attendly / Metrics/Base.space.6",
+    "unit": "px"
+  },
+  "foundation.space-8": {
+    "path": "Attendly / Metrics/Base.space.8",
+    "unit": "px"
+  },
+  "foundation.space-10": {
+    "path": "Attendly / Metrics/Base.space.10",
+    "unit": "px"
+  },
+  "foundation.space-12": {
+    "path": "Attendly / Metrics/Base.space.12",
+    "unit": "px"
+  },
+  "foundation.space-14": {
+    "path": "Attendly / Metrics/Base.space.14",
+    "unit": "px"
+  },
+  "foundation.space-16": {
+    "path": "Attendly / Metrics/Base.space.16",
+    "unit": "px"
+  },
+  "foundation.space-20": {
+    "path": "Attendly / Metrics/Base.space.20",
+    "unit": "px"
+  },
+  "foundation.space-24": {
+    "path": "Attendly / Metrics/Base.space.24",
+    "unit": "px"
+  },
+  "foundation.space-28": {
+    "path": "Attendly / Metrics/Base.space.28",
+    "unit": "px"
+  },
+  "foundation.space-32": {
+    "path": "Attendly / Metrics/Base.space.32",
+    "unit": "px"
+  },
+  "foundation.space-40": {
+    "path": "Attendly / Metrics/Base.space.40",
+    "unit": "px"
+  },
+  "foundation.space-48": {
+    "path": "Attendly / Metrics/Base.space.48",
+    "unit": "px"
+  },
+  "foundation.space-56": {
+    "path": "Attendly / Metrics/Base.space.56",
+    "unit": "px"
+  },
+  "foundation.space-64": {
+    "path": "Attendly / Metrics/Base.space.64",
+    "unit": "px"
+  },
+  "foundation.radius-6": {
+    "path": "Attendly / Metrics/Base.radius.6",
+    "unit": "px"
+  },
+  "foundation.radius-8": {
+    "path": "Attendly / Metrics/Base.radius.8",
+    "unit": "px"
+  },
+  "foundation.radius-10": {
+    "path": "Attendly / Metrics/Base.radius.10",
+    "unit": "px"
+  },
+  "foundation.radius-12": {
+    "path": "Attendly / Metrics/Base.radius.12",
+    "unit": "px"
+  },
+  "foundation.radius-16": {
+    "path": "Attendly / Metrics/Base.radius.16",
+    "unit": "px"
+  },
+  "foundation.radius-20": {
+    "path": "Attendly / Metrics/Base.radius.20",
+    "unit": "px"
+  },
+  "foundation.radius-24": {
+    "path": "Attendly / Metrics/Base.radius.24",
+    "unit": "px"
+  },
+  "foundation.radius-32": {
+    "path": "Attendly / Metrics/Base.radius.32",
+    "unit": "px"
+  },
+  "foundation.radius-999": {
+    "path": "Attendly / Metrics/Base.radius.999",
+    "unit": "px"
+  },
+  "foundation.border-default": {
+    "path": "Attendly / Metrics/Base.border.default",
+    "unit": "px"
+  },
+  "foundation.border-focus": {
+    "path": "Attendly / Metrics/Base.border.focus",
+    "unit": "px"
+  },
+  "foundation.icon-sm": {
+    "path": "Attendly / Metrics/Base.icon.sm",
+    "unit": "px"
+  },
+  "foundation.icon-md": {
+    "path": "Attendly / Metrics/Base.icon.md",
+    "unit": "px"
+  },
+  "foundation.icon-lg": {
+    "path": "Attendly / Metrics/Base.icon.lg",
+    "unit": "px"
+  },
+  "foundation.breakpoint-mobile": {
+    "path": "Attendly / Metrics/Base.breakpoint.mobile",
+    "unit": "px"
+  },
+  "foundation.breakpoint-tablet": {
+    "path": "Attendly / Metrics/Base.breakpoint.tablet",
+    "unit": "px"
+  },
+  "foundation.breakpoint-desktop": {
+    "path": "Attendly / Metrics/Base.breakpoint.desktop",
+    "unit": "px"
+  },
+  "foundation.shadow-card-blur": {
+    "path": "Attendly / Metrics/Base.shadow.card.blur",
+    "unit": "px"
+  },
+  "foundation.shadow-card-y": {
+    "path": "Attendly / Metrics/Base.shadow.card.y",
+    "unit": "px"
+  },
+  "foundation.shadow-card-opacity": {
+    "path": "Attendly / Metrics/Base.shadow.card.opacity"
+  },
+  "radius.sm": {
+    "path": "Attendly / Metrics/Base.radius.8",
+    "unit": "px"
+  },
+  "radius.md": {
+    "path": "Attendly / Metrics/Base.radius.12",
+    "unit": "px"
+  },
+  "radius.lg": {
+    "path": "Attendly / Metrics/Base.radius.16",
+    "unit": "px"
+  },
+  "radius.full": {
+    "path": "Attendly / Metrics/Base.radius.999",
+    "unit": "px"
   }
 }

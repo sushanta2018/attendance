@@ -20,24 +20,28 @@ test('built plugin detects a Figma change and updates GitHub without touching ot
   const variables = [];
   const primitiveId = 'VariableCollectionId:2:34';
   const semanticId = 'VariableCollectionId:2:35';
+  const metricsId = 'VariableCollectionId:2:36';
   function walk(node, path, collection, mode) {
     for (const [key, value] of Object.entries(node)) {
       if (!value || typeof value !== 'object' || Array.isArray(value)) continue;
-      if (value.$type === 'color') {
+      if (['color', 'number', 'text'].includes(value.$type)) {
         const name = [...path, key].join('/');
         const color = value.$value;
-        const alias = /^\{(.+)\}$/.exec(color);
+        const alias =
+          typeof color === 'string' ? /^\{(.+)\}$/.exec(color) : null;
         const val = alias
           ? {
               type: 'VARIABLE_ALIAS',
               id: `primitive:${alias[1].replaceAll('.', '/')}`,
             }
-          : {
-              r: parseInt(color.slice(1, 3), 16) / 255,
-              g: parseInt(color.slice(3, 5), 16) / 255,
-              b: parseInt(color.slice(5, 7), 16) / 255,
-              a: 1,
-            };
+          : value.$type !== 'color'
+            ? color
+            : {
+                r: parseInt(color.slice(1, 3), 16) / 255,
+                g: parseInt(color.slice(3, 5), 16) / 255,
+                b: parseInt(color.slice(5, 7), 16) / 255,
+                a: 1,
+              };
         variables.push({
           id:
             collection === primitiveId
@@ -53,6 +57,9 @@ test('built plugin detects a Figma change and updates GitHub without touching ot
   }
   walk(file['Attendly / Primitives/Base'], [], primitiveId, '2:3');
   walk(file['Attendly / Semantic/Light'], [], semanticId, '2:4');
+  walk(file['Attendly / Metrics/Base'], [], metricsId, '2:5');
+  const spacing = variables.find((v) => v.name === 'space/16');
+  spacing.valuesByMode['2:5'] = Number(spacing.valuesByMode['2:5']) + 1;
   const primary = variables.find((v) => v.name === 'blue/600');
   const original = file['Attendly / Primitives/Base'].blue['600'].$value;
   const replacement =
@@ -66,11 +73,18 @@ test('built plugin detects a Figma change and updates GitHub without touching ot
   const messages = [];
   const figma = {
     showUI() {},
+    getLocalTextStylesAsync: async () => [],
+    getLocalEffectStylesAsync: async () => [],
     variables: {
       getLocalVariablesAsync: async () => variables,
       getVariableCollectionByIdAsync: async (id) => ({
         id,
-        modes: [{ modeId: id === primitiveId ? '2:3' : '2:4' }],
+        modes: [
+          {
+            modeId:
+              id === primitiveId ? '2:3' : id === semanticId ? '2:4' : '2:5',
+          },
+        ],
       }),
     },
     ui: { postMessage: (message) => messages.push(message) },
@@ -148,9 +162,13 @@ test('built plugin detects a Figma change and updates GitHub without touching ot
     updated['Attendly / Primitives/Base'].blue['600'].$value,
     replacement,
   );
+  assert.equal(
+    updated['Attendly / Metrics/Base'].space['16'].$value,
+    file['Attendly / Metrics/Base'].space['16'].$value + 1,
+  );
   assert.deepEqual(
-    updated['Attendly / Metrics/Base'],
-    file['Attendly / Metrics/Base'],
+    updated['Attendly / Metrics/Base'].type,
+    file['Attendly / Metrics/Base'].type,
   );
   assert.match(elements.status.textContent, /sent to GitHub/);
 });
