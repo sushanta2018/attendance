@@ -1,0 +1,9 @@
+{
+  "name": "@attendly/design-tokens",
+  "private": true,
+  "version": "0.1.0",
+  "exports": {
+    "./tokens.css": "./src/tokens.css",
+    "./tokens.scss": "./src/_tokens.scss"
+  }
+}

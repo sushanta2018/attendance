@@ -1,0 +1,32 @@
+{
+  "name": "attendly",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "dev": "pnpm --filter @attendly/web dev",
+    "build": "pnpm tokens:build && pnpm --filter @attendly/web build",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "tokens:build": "node packages/design-tokens/scripts/generate.mjs",
+    "tokens:sync": "node packages/design-tokens/scripts/sync-tokens-studio.mjs",
+    "tokens:test": "node --test packages/design-tokens/scripts/*.test.mjs",
+    "storybook": "pnpm --filter @attendly/web storybook",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test:structure": "node --test apps/web/tests/*.test.mjs",
+    "lint": "eslint . --max-warnings 0",
+    "lint:fix": "eslint . --fix",
+    "icons:build": "node packages/icons/scripts/build-icons.mjs",
+    "test:icons": "node --test packages/icons/tests/*.test.mjs",
+    "tokens:sync:figma-enterprise": "node packages/design-tokens/scripts/sync-figma.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^16.5.0",
+    "prettier": "^3.10.2",
+    "typescript": "^5.7.0",
+    "typescript-eslint": "^8.75.0"
+  }
+}

@@ -1,0 +1,16 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+storybook-static
+
+# Local tooling and build caches
+coverage
+.turbo
+.vite
+*.tsbuildinfo
+*.log
+
+# Operating system files
+.DS_Store

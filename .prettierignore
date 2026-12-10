@@ -1,0 +1,13 @@
+node_modules
+**/node_modules
+**/dist
+**/storybook-static
+pnpm-lock.yaml
+packages/design-tokens/src/tokens.css
+packages/design-tokens/src/_tokens.scss
+packages/ui/src/fonts/open-sans
+
+# Generated icon fonts and original Figma exports
+packages/icons/src/generated
+packages/icons/assets/svg
+packages/icons/assets/outlined

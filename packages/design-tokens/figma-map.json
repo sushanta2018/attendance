@@ -1,0 +1,78 @@
+{
+  "color.primary": {
+    "variableId": "VariableID:2:57",
+    "modeId": "2:4"
+  },
+  "color.primary-hover": {
+    "variableId": "VariableID:2:58",
+    "modeId": "2:4"
+  },
+  "color.primary-soft": {
+    "variableId": "VariableID:2:59",
+    "modeId": "2:4"
+  },
+  "color.primary-highlight": {
+    "variableId": "VariableID:2:61",
+    "modeId": "2:4"
+  },
+  "color.navy": {
+    "variableId": "VariableID:2:62",
+    "modeId": "2:4"
+  },
+  "color.background": {
+    "variableId": "VariableID:2:63",
+    "modeId": "2:4"
+  },
+  "color.surface": {
+    "variableId": "VariableID:2:64",
+    "modeId": "2:4"
+  },
+  "color.surface-subtle": {
+    "variableId": "VariableID:2:65",
+    "modeId": "2:4"
+  },
+  "color.text": {
+    "variableId": "VariableID:2:66",
+    "modeId": "2:4"
+  },
+  "color.text-muted": {
+    "variableId": "VariableID:2:67",
+    "modeId": "2:4"
+  },
+  "color.border": {
+    "variableId": "VariableID:2:69",
+    "modeId": "2:4"
+  },
+  "color.success": {
+    "variableId": "VariableID:2:71",
+    "modeId": "2:4"
+  },
+  "color.success-soft": {
+    "variableId": "VariableID:2:72",
+    "modeId": "2:4"
+  },
+  "color.warning": {
+    "variableId": "VariableID:2:73",
+    "modeId": "2:4"
+  },
+  "color.warning-soft": {
+    "variableId": "VariableID:2:74",
+    "modeId": "2:4"
+  },
+  "color.error": {
+    "variableId": "VariableID:2:75",
+    "modeId": "2:4"
+  },
+  "color.error-soft": {
+    "variableId": "VariableID:2:76",
+    "modeId": "2:4"
+  },
+  "color.leave": {
+    "variableId": "VariableID:2:79",
+    "modeId": "2:4"
+  },
+  "color.leave-soft": {
+    "variableId": "VariableID:2:80",
+    "modeId": "2:4"
+  }
+}

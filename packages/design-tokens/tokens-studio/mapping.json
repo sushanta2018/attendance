@@ -1,0 +1,110 @@
+{
+  "color.primary": {
+    "path": "global.color.primary"
+  },
+  "color.primary-hover": {
+    "path": "global.color.primary-hover"
+  },
+  "color.primary-soft": {
+    "path": "global.color.primary-soft"
+  },
+  "color.text": {
+    "path": "global.color.text"
+  },
+  "color.text-muted": {
+    "path": "global.color.text-muted"
+  },
+  "color.surface": {
+    "path": "global.color.surface"
+  },
+  "color.background": {
+    "path": "global.color.background"
+  },
+  "color.border": {
+    "path": "global.color.border"
+  },
+  "color.success": {
+    "path": "global.color.success"
+  },
+  "color.success-soft": {
+    "path": "global.color.success-soft"
+  },
+  "color.warning": {
+    "path": "global.color.warning"
+  },
+  "color.warning-soft": {
+    "path": "global.color.warning-soft"
+  },
+  "color.error": {
+    "path": "global.color.error"
+  },
+  "color.error-soft": {
+    "path": "global.color.error-soft"
+  },
+  "color.navy": {
+    "path": "global.color.navy"
+  },
+  "color.primary-highlight": {
+    "path": "global.color.primary-highlight"
+  },
+  "color.leave": {
+    "path": "global.color.leave"
+  },
+  "color.leave-soft": {
+    "path": "global.color.leave-soft"
+  },
+  "color.surface-subtle": {
+    "path": "global.color.surface-subtle"
+  },
+  "space.1": {
+    "path": "global.space.1"
+  },
+  "space.2": {
+    "path": "global.space.2"
+  },
+  "space.3": {
+    "path": "global.space.3"
+  },
+  "space.4": {
+    "path": "global.space.4"
+  },
+  "space.5": {
+    "path": "global.space.5"
+  },
+  "space.6": {
+    "path": "global.space.6"
+  },
+  "space.8": {
+    "path": "global.space.8"
+  },
+  "space.10": {
+    "path": "global.space.10"
+  },
+  "font.family": {
+    "path": "global.font.family"
+  },
+  "font-size.xs": {
+    "path": "global.font-size.xs"
+  },
+  "font-size.sm": {
+    "path": "global.font-size.sm"
+  },
+  "font-size.base": {
+    "path": "global.font-size.base"
+  },
+  "font-size.lg": {
+    "path": "global.font-size.lg"
+  },
+  "font-size.xl": {
+    "path": "global.font-size.xl"
+  },
+  "font-size.2xl": {
+    "path": "global.font-size.2xl"
+  },
+  "font-size.3xl": {
+    "path": "global.font-size.3xl"
+  },
+  "font-size.4xl": {
+    "path": "global.font-size.4xl"
+  }
+}

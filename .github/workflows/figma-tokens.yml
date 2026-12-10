@@ -1,0 +1,31 @@
+name: Generate design tokens
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'packages/design-tokens/tokens-studio/**'
+      - 'packages/design-tokens/scripts/sync-tokens-studio.mjs'
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  generate:
+    if: github.event_name == 'workflow_dispatch' || github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm tokens:sync && pnpm tokens:build && pnpm tokens:test && pnpm typecheck && pnpm build
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: automation/tokens-studio-generated
+          title: 'Update shared design tokens'
+          commit-message: 'Update shared design tokens'
+          body: 'Generated from the Tokens Studio source on the default branch. Review visual changes before merging.'
