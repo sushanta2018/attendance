@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
   push:
     paths:
+      - 'attendance.json'
       - 'packages/design-tokens/tokens-studio/**'
       - 'packages/design-tokens/scripts/sync-tokens-studio.mjs'
 permissions:

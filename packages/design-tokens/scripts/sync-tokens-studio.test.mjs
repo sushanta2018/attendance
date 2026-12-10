@@ -39,3 +39,18 @@ test('rejects missing values, circular aliases and unsafe CSS', () => {
     /Unsafe/,
   );
 });
+
+test('resolves imported semantic aliases against the Attendly primitive set', () => {
+  const source = {
+    'Attendly / Primitives/Base': { blue: { 600: { $value: '#2454db' } } },
+    'Attendly / Semantic/Light': { primary: { $value: '{blue.600}' } },
+  };
+  assert.equal(
+    convertTokens(
+      source,
+      { 'color.primary': { path: 'Attendly / Semantic/Light.primary' } },
+      {},
+    ).color.primary,
+    '#2454db',
+  );
+});

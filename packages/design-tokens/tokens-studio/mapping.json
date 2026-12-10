@@ -1,93 +1,103 @@
 {
   "color.primary": {
-    "path": "global.color.primary"
+    "path": "Attendly / Semantic/Light.color.primary.default"
   },
   "color.primary-hover": {
-    "path": "global.color.primary-hover"
+    "path": "Attendly / Semantic/Light.color.primary.hover"
   },
   "color.primary-soft": {
-    "path": "global.color.primary-soft"
+    "path": "Attendly / Semantic/Light.color.primary.tint"
   },
   "color.text": {
-    "path": "global.color.text"
+    "path": "Attendly / Semantic/Light.color.text.primary"
   },
   "color.text-muted": {
-    "path": "global.color.text-muted"
+    "path": "Attendly / Semantic/Light.color.text.secondary"
   },
   "color.surface": {
-    "path": "global.color.surface"
+    "path": "Attendly / Semantic/Light.color.surface.default"
   },
   "color.background": {
-    "path": "global.color.background"
+    "path": "Attendly / Semantic/Light.color.background.canvas"
   },
   "color.border": {
-    "path": "global.color.border"
+    "path": "Attendly / Semantic/Light.color.border.default"
   },
   "color.success": {
-    "path": "global.color.success"
+    "path": "Attendly / Semantic/Light.color.status.success"
   },
   "color.success-soft": {
-    "path": "global.color.success-soft"
+    "path": "Attendly / Semantic/Light.color.status.success-bg"
   },
   "color.warning": {
-    "path": "global.color.warning"
+    "path": "Attendly / Semantic/Light.color.status.warning"
   },
   "color.warning-soft": {
-    "path": "global.color.warning-soft"
+    "path": "Attendly / Semantic/Light.color.status.warning-bg"
   },
   "color.error": {
-    "path": "global.color.error"
+    "path": "Attendly / Semantic/Light.color.status.error"
   },
   "color.error-soft": {
-    "path": "global.color.error-soft"
+    "path": "Attendly / Semantic/Light.color.status.error-bg"
   },
   "color.navy": {
-    "path": "global.color.navy"
+    "path": "Attendly / Semantic/Light.color.accent.navy"
   },
   "color.primary-highlight": {
-    "path": "global.color.primary-highlight"
+    "path": "Attendly / Semantic/Light.color.primary.highlight"
   },
   "color.leave": {
-    "path": "global.color.leave"
+    "path": "Attendly / Semantic/Light.color.status.leave"
   },
   "color.leave-soft": {
-    "path": "global.color.leave-soft"
+    "path": "Attendly / Semantic/Light.color.status.leave-bg"
   },
   "color.surface-subtle": {
-    "path": "global.color.surface-subtle"
+    "path": "Attendly / Semantic/Light.color.surface.subtle"
   },
   "space.1": {
-    "path": "global.space.1"
+    "path": "Attendly / Metrics/Base.space.4",
+    "unit": "px"
   },
   "space.2": {
-    "path": "global.space.2"
+    "path": "Attendly / Metrics/Base.space.8",
+    "unit": "px"
   },
   "space.3": {
-    "path": "global.space.3"
+    "path": "Attendly / Metrics/Base.space.12",
+    "unit": "px"
   },
   "space.4": {
-    "path": "global.space.4"
+    "path": "Attendly / Metrics/Base.space.16",
+    "unit": "px"
   },
   "space.5": {
-    "path": "global.space.5"
+    "path": "Attendly / Metrics/Base.space.20",
+    "unit": "px"
   },
   "space.6": {
-    "path": "global.space.6"
+    "path": "Attendly / Metrics/Base.space.24",
+    "unit": "px"
   },
   "space.8": {
-    "path": "global.space.8"
+    "path": "Attendly / Metrics/Base.space.32",
+    "unit": "px"
   },
   "space.10": {
-    "path": "global.space.10"
+    "path": "Attendly / Metrics/Base.space.40",
+    "unit": "px"
   },
   "font.family": {
-    "path": "global.font.family"
+    "path": "Attendly / Metrics/Base.type.family"
   },
   "font-size.xs": {
-    "path": "global.font-size.xs"
+    "path": "Attendly / Metrics/Base.type.caption.size",
+    "unit": "px"
   },
   "font-size.sm": {
-    "path": "global.font-size.sm"
+    "path": "Attendly / Metrics/Base.type.body.size",
+    "unit": "px"
   },
   "font-size.base": {
     "path": "global.font-size.base"
@@ -106,5 +116,73 @@
   },
   "font-size.4xl": {
     "path": "global.font-size.4xl"
+  },
+  "font-size.display": {
+    "path": "Attendly / Metrics/Base.type.display.size",
+    "unit": "px"
+  },
+  "font-size.page-heading": {
+    "path": "Attendly / Metrics/Base.type.page-heading.size",
+    "unit": "px"
+  },
+  "font-size.section-heading": {
+    "path": "Attendly / Metrics/Base.type.section-heading.size",
+    "unit": "px"
+  },
+  "font-size.body": {
+    "path": "Attendly / Metrics/Base.type.body.size",
+    "unit": "px"
+  },
+  "font-size.label": {
+    "path": "Attendly / Metrics/Base.type.label.size",
+    "unit": "px"
+  },
+  "font-size.caption": {
+    "path": "Attendly / Metrics/Base.type.caption.size",
+    "unit": "px"
+  },
+  "font-size.metric": {
+    "path": "Attendly / Metrics/Base.type.metric.size",
+    "unit": "px"
+  },
+  "line-height.display": {
+    "path": "Attendly / Metrics/Base.type.display.line-height",
+    "unit": "px"
+  },
+  "line-height.page-heading": {
+    "path": "Attendly / Metrics/Base.type.page-heading.line-height",
+    "unit": "px"
+  },
+  "line-height.section-heading": {
+    "path": "Attendly / Metrics/Base.type.section-heading.line-height",
+    "unit": "px"
+  },
+  "line-height.body": {
+    "path": "Attendly / Metrics/Base.type.body.line-height",
+    "unit": "px"
+  },
+  "line-height.label": {
+    "path": "Attendly / Metrics/Base.type.label.line-height",
+    "unit": "px"
+  },
+  "line-height.caption": {
+    "path": "Attendly / Metrics/Base.type.caption.line-height",
+    "unit": "px"
+  },
+  "line-height.metric": {
+    "path": "Attendly / Metrics/Base.type.metric.line-height",
+    "unit": "px"
+  },
+  "font-weight.regular": {
+    "path": "Attendly / Metrics/Base.type.weight.regular"
+  },
+  "font-weight.medium": {
+    "path": "Attendly / Metrics/Base.type.weight.medium"
+  },
+  "font-weight.semibold": {
+    "path": "Attendly / Metrics/Base.type.weight.semibold"
+  },
+  "font-weight.bold": {
+    "path": "Attendly / Metrics/Base.type.weight.bold"
   }
 }

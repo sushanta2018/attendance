@@ -8,7 +8,10 @@ export function convertTokens(source, mapping, current) {
   const read = (path) => {
     const parts = path.split('.');
     const lookup = (root) => parts.reduce((entry, part) => entry?.[part], root);
-    const value = lookup(source) ?? lookup(source.global);
+    const value =
+      lookup(source) ??
+      lookup(source.global) ??
+      lookup(source['Attendly / Primitives/Base']);
     if (value === undefined)
       throw new Error(`Missing Tokens Studio value: ${path}`);
     return value;
@@ -70,12 +73,18 @@ export function convertTokens(source, mapping, current) {
 async function main() {
   const load = async (file) =>
     JSON.parse(await readFile(new URL(file, base), 'utf8'));
-  const [source, mapping, current] = await Promise.all([
+  const [source, fallback, mapping, current] = await Promise.all([
+    JSON.parse(
+      await readFile(
+        new URL('../../../attendance.json', import.meta.url),
+        'utf8',
+      ),
+    ),
     load('tokens-studio/global.json'),
     load('tokens-studio/mapping.json'),
     load('tokens.json'),
   ]);
-  const output = convertTokens(source, mapping, current);
+  const output = convertTokens({ ...source, ...fallback }, mapping, current);
   await writeFile(
     new URL('tokens.json', base),
     `${JSON.stringify(output, null, 2)}\n`,
