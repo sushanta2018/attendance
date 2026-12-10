@@ -32,11 +32,14 @@ function snapshot() {
 
 test('changes Figma colors without modifying typography, spacing or input', () => {
   const colors = snapshot();
-  colors[PRIMITIVES]['blue/600'] = '#d92d20';
+  const original = colors[PRIMITIVES]['blue/600'];
+  const replacement =
+    original.toLowerCase() === '#d92d20' ? '#2454db' : '#d92d20';
+  colors[PRIMITIVES]['blue/600'] = replacement;
   const result = mergeColors(tokens, colors);
   assert.equal(result.changed, true);
-  assert.equal(result.data[PRIMITIVES].blue['600'].$value, '#d92d20');
-  assert.equal(tokens[PRIMITIVES].blue['600'].$value, '#2454db');
+  assert.equal(result.data[PRIMITIVES].blue['600'].$value, replacement);
+  assert.equal(tokens[PRIMITIVES].blue['600'].$value, original);
   assert.deepEqual(
     result.data['Attendly / Metrics/Base'],
     tokens['Attendly / Metrics/Base'],
@@ -69,7 +72,11 @@ test('converts alpha and validates color channels', () => {
 test('GitHub sync retries an update conflict using the latest file SHA', async () => {
   const { updateGithub } = await import('../src/github.ts');
   const colors = snapshot();
-  colors[PRIMITIVES]['blue/600'] = '#d92d20';
+  const replacement =
+    colors[PRIMITIVES]['blue/600'].toLowerCase() === '#d92d20'
+      ? '#2454db'
+      : '#d92d20';
+  colors[PRIMITIVES]['blue/600'] = replacement;
   const calls = [];
   const request = async (url, options) => {
     calls.push({ url, options });
@@ -100,7 +107,7 @@ test('GitHub sync retries an update conflict using the latest file SHA', async (
   const committed = JSON.parse(
     Buffer.from(JSON.parse(calls[3].options.body).content, 'base64').toString(),
   );
-  assert.equal(committed[PRIMITIVES].blue['600'].$value, '#d92d20');
+  assert.equal(committed[PRIMITIVES].blue['600'].$value, replacement);
 });
 
 test('GitHub sync avoids writes when unchanged and reports failed reads', async () => {

@@ -54,10 +54,13 @@ test('built plugin detects a Figma change and updates GitHub without touching ot
   walk(file['Attendly / Primitives/Base'], [], primitiveId, '2:3');
   walk(file['Attendly / Semantic/Light'], [], semanticId, '2:4');
   const primary = variables.find((v) => v.name === 'blue/600');
+  const original = file['Attendly / Primitives/Base'].blue['600'].$value;
+  const replacement =
+    original.toLowerCase() === '#d92d20' ? '#2454db' : '#d92d20';
   primary.valuesByMode['2:3'] = {
-    r: 217 / 255,
-    g: 45 / 255,
-    b: 32 / 255,
+    r: parseInt(replacement.slice(1, 3), 16) / 255,
+    g: parseInt(replacement.slice(3, 5), 16) / 255,
+    b: parseInt(replacement.slice(5, 7), 16) / 255,
     a: 1,
   };
   const messages = [];
@@ -76,7 +79,7 @@ test('built plugin detects a Figma change and updates GitHub without touching ot
   await figma.ui.onmessage({ type: 'read-colors', generation: 1 });
   assert.equal(
     messages[0].snapshot['Attendly / Primitives/Base']['blue/600'],
-    '#d92d20',
+    replacement,
   );
   const events = {};
   const elements = Object.fromEntries(
@@ -143,7 +146,7 @@ test('built plugin detects a Figma change and updates GitHub without touching ot
   const updated = JSON.parse(Buffer.from(body.content, 'base64').toString());
   assert.equal(
     updated['Attendly / Primitives/Base'].blue['600'].$value,
-    '#d92d20',
+    replacement,
   );
   assert.deepEqual(
     updated['Attendly / Metrics/Base'],
