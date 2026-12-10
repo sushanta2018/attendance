@@ -812,7 +812,7 @@
       },
       "600": {
         "$type": "color",
-        "$value": "#09654b"
+        "$value": "#2e5ce5"
       },
       "700": {
         "$type": "color",
@@ -1467,7 +1467,7 @@
         },
         "opacity": {
           "$type": "number",
-          "$value": 0.06
+          "$value": 0.05999999865889549
         }
       }
     }
@@ -1483,5 +1483,213 @@
       "Attendly / Semantic/Light",
       "Attendly / Metrics/Base"
     ]
+  },
+  "$extensions": {
+    "com.attendly.figma.styles": {
+      "text": [
+        {
+          "id": "S:1a9ea13c1e27af0effb7118fec615150e1d00113,",
+          "name": "Attendly / Metric",
+          "fontName": {
+            "family": "Open Sans",
+            "style": "Bold",
+            "variationSettings": {
+              "wdth": 100,
+              "wght": 700
+            }
+          },
+          "fontSize": 29,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 36
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "paragraphIndent": 0,
+          "paragraphSpacing": 0
+        },
+        {
+          "id": "S:1d4193ca1a880f5ec82d8436296b62ed4575bac2,",
+          "name": "Attendly / Page heading",
+          "fontName": {
+            "family": "Open Sans",
+            "style": "Bold",
+            "variationSettings": {
+              "wdth": 100,
+              "wght": 700
+            }
+          },
+          "fontSize": 32,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 40
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "paragraphIndent": 0,
+          "paragraphSpacing": 0
+        },
+        {
+          "id": "S:34baeffa4f625930ea94a02a51624ff3b6c0ca3f,",
+          "name": "Attendly / Body",
+          "fontName": {
+            "family": "Open Sans",
+            "style": "Regular",
+            "variationSettings": {
+              "wdth": 100,
+              "wght": 400
+            }
+          },
+          "fontSize": 14,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 22
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "paragraphIndent": 0,
+          "paragraphSpacing": 0
+        },
+        {
+          "id": "S:6d8e6c197231283c98bf18227d87152ece4811bb,",
+          "name": "Attendly / Caption",
+          "fontName": {
+            "family": "Open Sans",
+            "style": "Regular",
+            "variationSettings": {
+              "wdth": 100,
+              "wght": 400
+            }
+          },
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 17
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "paragraphIndent": 0,
+          "paragraphSpacing": 0
+        },
+        {
+          "id": "S:8c833bdd7e32c0ce3ce22493b6a5c8150e423a8a,",
+          "name": "Attendly / Display",
+          "fontName": {
+            "family": "Open Sans",
+            "style": "Bold",
+            "variationSettings": {
+              "wdth": 100,
+              "wght": 700
+            }
+          },
+          "fontSize": 48,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 54
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "paragraphIndent": 0,
+          "paragraphSpacing": 0
+        },
+        {
+          "id": "S:9fc6b30ca7d7fe0d9c2c424ccaa0ad0397dd28c6,",
+          "name": "Attendly / Section heading",
+          "fontName": {
+            "family": "Open Sans",
+            "style": "SemiBold",
+            "variationSettings": {
+              "wdth": 100,
+              "wght": 600
+            }
+          },
+          "fontSize": 19,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 26
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "paragraphIndent": 0,
+          "paragraphSpacing": 0
+        },
+        {
+          "id": "S:d2e2fc391f23df0a9a2920985318d740e254e2b1,",
+          "name": "Attendly / Label",
+          "fontName": {
+            "family": "Open Sans",
+            "style": "SemiBold",
+            "variationSettings": {
+              "wdth": 100,
+              "wght": 600
+            }
+          },
+          "fontSize": 13,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 18
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "paragraphIndent": 0,
+          "paragraphSpacing": 0
+        }
+      ],
+      "effects": [
+        {
+          "id": "S:3e92bf6af0ab5bddc04061ceaab334e4ab763407,",
+          "name": "Attendly / Card elevation",
+          "effects": [
+            {
+              "type": "DROP_SHADOW",
+              "visible": true,
+              "radius": 8,
+              "boundVariables": {},
+              "color": {
+                "r": 0.062745101749897,
+                "g": 0.1411764770746231,
+                "b": 0.3176470696926117,
+                "a": 0.05999999865889549
+              },
+              "offset": {
+                "x": 0,
+                "y": 2
+              },
+              "spread": 0,
+              "blendMode": "NORMAL",
+              "showShadowBehindNode": true
+            }
+          ]
+        }
+      ]
+    }
   }
 }
