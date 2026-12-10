@@ -1,6 +1,6 @@
 import { COLLECTIONS, STYLES, formatColor, type Snapshot } from './core';
 
-figma.showUI(__html__, { width: 380, height: 340, themeColors: true });
+figma.showUI(__html__, { width: 420, height: 660, themeColors: true });
 
 async function snapshotColors(): Promise<Snapshot> {
   const variables = await figma.variables.getLocalVariablesAsync();

@@ -3,35 +3,176 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Attendly Color Sync</title>
+    <title>Token base design Sync</title>
+    <style>
+      /* PLUGIN_STYLES */
+    </style>
   </head>
-  <body>
-    <main>
-      <h1>Attendly Color Sync</h1>
-      <p>
-        While this plugin is open, foundation variable changes are checked every
-        30 seconds and sent to GitHub. GitHub Actions proposes the generated
-        changes for review.
-      </p>
-      <p>
-        Repository: <strong>sushanta2018/attendance</strong>, branch
-        <strong>main</strong>.
-      </p>
-      <label for="token">GitHub personal access token</label><br />
-      <input
-        id="token"
-        type="password"
-        autocomplete="off"
-        spellcheck="false"
-        placeholder="Fine-grained token"
-      />
-      <p>
-        Your token stays in memory for this session and is sent only to
-        api.github.com. It is not saved by the plugin.
-      </p>
-      <button id="start" type="button">Start syncing</button>
-      <button id="stop" type="button" disabled>Stop</button>
-      <p id="status" role="status" aria-live="polite">Not syncing.</p>
+  <body
+    class="m-0 bg-[var(--color-background)] font-sans text-[var(--color-text)] antialiased"
+  >
+    <main class="mx-auto min-h-screen max-w-lg">
+      <header
+        class="border-b border-[var(--color-border)] bg-[var(--color-surface)] px-5 py-4"
+      >
+        <div class="flex items-center gap-3">
+          <div
+            aria-hidden="true"
+            class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--color-primary)] text-base font-bold text-[var(--color-text-inverse)]"
+          >
+            A
+          </div>
+          <div class="min-w-0 flex-1">
+            <p
+              class="m-0 text-xs font-semibold uppercase tracking-wider text-[var(--color-text-muted)]"
+            >
+              Token base design sync
+            </p>
+            <!-- <h1 class="m-0 text-lg font-bold leading-tight">Foundation sync</h1> -->
+          </div>
+          <span
+            class="rounded-full border border-[var(--color-border)] px-2.5 py-1 text-xs font-semibold text-[var(--color-text-muted)]"
+            >Figma → GitHub</span
+          >
+        </div>
+      </header>
+
+      <div class="space-y-4 p-5">
+        <section
+          aria-labelledby="sync-title"
+          class="rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 shadow-sm"
+        >
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <p
+                class="m-0 text-xs font-semibold uppercase tracking-wider text-[var(--color-text-muted)]"
+              >
+                Your design system
+              </p>
+              <!-- <h2 id="sync-title" class="mt-1 mb-0 text-base font-bold">
+                Keep foundations in sync
+              </h2> -->
+            </div>
+            <span
+              class="shrink-0 rounded-full bg-[var(--color-primary-soft)] px-2.5 py-1 text-xs font-semibold text-[var(--color-primary)]"
+              >Every 30 sec</span
+            >
+          </div>
+          <p
+            class="mt-2 mb-0 text-sm leading-relaxed text-[var(--color-text-muted)]"
+          >
+            Send changes from this Figma file to GitHub while the plugin is
+            open.
+          </p>
+          <div
+            aria-label="Synced foundations"
+            class="mt-4 flex flex-wrap gap-2"
+          >
+            <span
+              class="rounded-md bg-[var(--color-background)] px-2.5 py-1 text-xs font-semibold"
+              >Colors</span
+            >
+            <span
+              class="rounded-md bg-[var(--color-background)] px-2.5 py-1 text-xs font-semibold"
+              >Typography</span
+            >
+            <span
+              class="rounded-md bg-[var(--color-background)] px-2.5 py-1 text-xs font-semibold"
+              >Spacing</span
+            >
+            <span
+              class="rounded-md bg-[var(--color-background)] px-2.5 py-1 text-xs font-semibold"
+              >More</span
+            >
+          </div>
+        </section>
+
+        <section
+          aria-labelledby="connection-title"
+          class="rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 shadow-sm"
+        >
+          <div class="flex items-center justify-between gap-3">
+            <h2 id="connection-title" class="m-0 text-sm font-bold">
+              GitHub connection
+            </h2>
+            <span
+              class="rounded-full bg-[var(--color-background)] px-2.5 py-1 text-xs font-semibold text-[var(--color-text-muted)]"
+              >main</span
+            >
+          </div>
+          <div class="mt-3 rounded-xl bg-[var(--color-background)] px-3 py-2.5">
+            <p class="m-0 text-xs text-[var(--color-text-muted)]">Repository</p>
+            <p class="mt-1 mb-0 break-all text-sm font-semibold">
+              sushanta2018 / attendance
+            </p>
+          </div>
+          <label for="token" class="mt-4 block text-sm font-semibold"
+            >Personal access token</label
+          >
+          <input
+            id="token"
+            type="password"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="Paste your fine-grained token"
+            aria-describedby="token-help"
+            class="mt-2 block w-full rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-2.5 text-sm text-[var(--color-text)] outline-none placeholder:text-[var(--color-text-muted)] focus-visible:border-[var(--color-primary)] focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] disabled:opacity-60"
+          />
+          <p
+            id="token-help"
+            class="mt-2 mb-0 text-xs leading-relaxed text-[var(--color-text-muted)]"
+          >
+            Your token stays in memory for this session and is sent only to
+            api.github.com.
+          </p>
+          <div class="mt-4 flex gap-2">
+            <button
+              id="start"
+              type="button"
+              class="flex-1 cursor-pointer rounded-lg bg-[var(--color-primary)] px-4 py-2.5 text-sm font-semibold text-[var(--color-text-inverse)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-primary)] disabled:cursor-not-allowed disabled:opacity-50"
+            >
+              Start syncing
+            </button>
+            <button
+              id="stop"
+              type="button"
+              disabled
+              class="cursor-pointer rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-4 py-2.5 text-sm font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-primary)] disabled:cursor-not-allowed disabled:opacity-40"
+            >
+              Stop
+            </button>
+          </div>
+        </section>
+
+        <section
+          aria-labelledby="activity-title"
+          class="rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 shadow-sm"
+        >
+          <div class="flex items-center gap-2">
+            <span
+              aria-hidden="true"
+              class="h-2 w-2 shrink-0 rounded-full bg-[var(--color-primary)]"
+            ></span>
+            <h2 id="activity-title" class="m-0 text-sm font-bold">
+              Sync activity
+            </h2>
+          </div>
+          <p
+            id="status"
+            role="status"
+            aria-live="polite"
+            class="mt-2 mb-0 text-sm leading-relaxed text-[var(--color-text-muted)]"
+          >
+            Not syncing.
+          </p>
+        </section>
+        <p
+          class="m-0 px-1 text-xs leading-relaxed text-[var(--color-text-muted)]"
+        >
+          GitHub Actions proposes token updates in a pull request. Review and
+          merge it to update the shared UI.
+        </p>
+      </div>
     </main>
     <script>
       /* PLUGIN_SCRIPT */

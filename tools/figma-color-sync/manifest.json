@@ -1,5 +1,5 @@
 {
-  "name": "Attendly Color Sync",
+  "name": "Token based design Sync",
   "api": "1.0.0",
   "main": "dist/main.js",
   "ui": "dist/ui.html",
