@@ -11,3 +11,6 @@ packages/ui/src/fonts/open-sans
 packages/icons/src/generated
 packages/icons/assets/svg
 packages/icons/assets/outlined
+
+# Tokens Studio owns the formatting of its export
+attendance.json

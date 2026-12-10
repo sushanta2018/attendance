@@ -2,7 +2,7 @@ import { twMerge } from 'tailwind-merge';
 import type { ButtonHTMLAttributes } from 'react';
 
 const variants = {
-  primary: 'bg-brand text-white hover:bg-brand-hover',
+  primary: 'bg-brand text-on-brand hover:bg-brand-hover',
   secondary: 'border border-stroke bg-surface text-ink',
   ghost: 'bg-transparent text-muted',
 };

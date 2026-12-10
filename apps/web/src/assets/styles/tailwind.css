@@ -4,6 +4,7 @@
   --color-brand: var(--color-primary);
   --color-brand-hover: var(--color-primary-hover);
   --color-brand-soft: var(--color-primary-soft);
+  --color-on-brand: var(--color-text-inverse);
   --color-ink: var(--color-text);
   --color-muted: var(--color-text-muted);
   --color-surface: var(--color-surface);

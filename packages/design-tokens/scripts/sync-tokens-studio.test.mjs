@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
 import { convertTokens } from './sync-tokens-studio.mjs';
 
 test('imports colors, aliases, spacing and typography while preserving other tokens', () => {
@@ -53,4 +54,26 @@ test('resolves imported semantic aliases against the Attendly primitive set', ()
     ).color.primary,
     '#2454db',
   );
+});
+
+test('Figma inverse-text primitive updates the mapped button foreground token', async () => {
+  const source = JSON.parse(
+    await readFile(
+      new URL('../../../attendance.json', import.meta.url),
+      'utf8',
+    ),
+  );
+  const mappings = JSON.parse(
+    await readFile(
+      new URL('../tokens-studio/mapping.json', import.meta.url),
+      'utf8',
+    ),
+  );
+  source['Attendly / Primitives/Base'].slate['0'].$value = '#fefdfc';
+  const result = convertTokens(
+    source,
+    { 'color.text-inverse': mappings['color.text-inverse'] },
+    {},
+  );
+  assert.equal(result.color['text-inverse'], '#fefdfc');
 });

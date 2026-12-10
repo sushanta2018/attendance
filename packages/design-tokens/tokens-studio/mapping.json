@@ -184,5 +184,8 @@
   },
   "font-weight.bold": {
     "path": "Attendly / Metrics/Base.type.weight.bold"
+  },
+  "color.text-inverse": {
+    "path": "Attendly / Semantic/Light.color.text.inverse"
   }
 }
