@@ -17,10 +17,15 @@
     "lint:fix": "eslint . --fix",
     "icons:build": "node packages/icons/scripts/build-icons.mjs",
     "test:icons": "node --test packages/icons/tests/*.test.mjs",
-    "tokens:sync:figma-enterprise": "node packages/design-tokens/scripts/sync-figma.mjs"
+    "tokens:sync:figma-enterprise": "node packages/design-tokens/scripts/sync-figma.mjs",
+    "figma-plugin:build": "node tools/figma-color-sync/build.mjs",
+    "figma-plugin:typecheck": "tsc -p tools/figma-color-sync/tsconfig.json",
+    "figma-plugin:test": "pnpm figma-plugin:build && node --experimental-strip-types --test tools/figma-color-sync/tests/*.test.mjs"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",
+    "@figma/plugin-typings": "^1.143.0",
+    "esbuild": "^0.28.2",
     "eslint": "^9.39.5",
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-react-hooks": "^7.1.1",

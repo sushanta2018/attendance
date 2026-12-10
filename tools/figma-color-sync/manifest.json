@@ -1,0 +1,12 @@
+{
+  "name": "Attendly Color Sync",
+  "api": "1.0.0",
+  "main": "dist/main.js",
+  "ui": "dist/ui.html",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": ["https://api.github.com"],
+    "reasoning": "Read and update Attendly color tokens in the selected GitHub repository."
+  }
+}

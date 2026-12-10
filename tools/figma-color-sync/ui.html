@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Attendly Color Sync</title>
+  </head>
+  <body>
+    <main>
+      <h1>Attendly Color Sync</h1>
+      <p>
+        While this plugin is open, color changes are checked every 30 seconds
+        and sent to GitHub. GitHub Actions proposes the generated changes for
+        review.
+      </p>
+      <p>
+        Repository: <strong>sushanta2018/attendance</strong>, branch
+        <strong>main</strong>.
+      </p>
+      <label for="token">GitHub personal access token</label><br />
+      <input
+        id="token"
+        type="password"
+        autocomplete="off"
+        spellcheck="false"
+        placeholder="Fine-grained token"
+      />
+      <p>
+        Your token stays in memory for this session and is sent only to
+        api.github.com. It is not saved by the plugin.
+      </p>
+      <button id="start" type="button">Start syncing</button>
+      <button id="stop" type="button" disabled>Stop</button>
+      <p id="status" role="status" aria-live="polite">Not syncing.</p>
+    </main>
+    <script>
+      /* PLUGIN_SCRIPT */
+    </script>
+  </body>
+</html>
